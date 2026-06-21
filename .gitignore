@@ -1,0 +1,10 @@
+# jarvis/.gitignore
+.venv
+.env
+
+database/*.db
+database/*.pkl
+database/*.bin
+database/*.json
+
+logs/*.log
