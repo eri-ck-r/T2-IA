@@ -3,14 +3,14 @@ import getpass
 
 
 def setup_env():
-    lia_url = input("Enter LIA_URL: ").strip()
-    llm_api_key = input("Enter LLM_API_KEY (hidden): ").strip()
+    lia_url = input("Coloque o LIA_URL: ").strip()
+    llm_api_key = input("Coloque a LLM_API_KEY: ").strip()
 
     with open('.env', 'w') as f:
         f.write(f"LIA_URL={lia_url}\n")
         f.write(f"LLM_API_KEY={llm_api_key}\n")
 
-    print("✓ .env file created successfully!")
+    print("Arquivo .env criado! (@^0^@)/ ")
 
 
 if __name__ == "__main__":
