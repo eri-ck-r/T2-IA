@@ -61,13 +61,13 @@ As limitações dos datasets foram, principalmente, predominância de imagens e 
 
 | Nome do PDF                 | Tipo de Documento | Limitações Identificadas                                                                                | Chunking Aplicado |
 |-----------------------------|-------------------|---------------------------------------------------------------------------------------------------------|-------------------|
-| Artigo_RUP                  | Artigo            | Parágrafos curtos, muita teoria                                                                         | Parágrafo         |
-| aula-knn                    | Slides de Aula    | Paragrafos curtos                                                                                       | Parágrafo         |
-| bfs-notes                   | Livro             | Muito código inline e figuras                                                                           | Parágrafo         |
-| floyd_warshall              | Livro             | Paragrafos curtos e muito LaTEX                                                                         | Parágrafo         |
-| IoT                         | Livro             | Ideias extensas para a classificação dos chunks                                                         | Parágrafo         |
-| modular                     | Livro             | Notação matemática densa                                                                                | Parágrafo         |
-| progparalela                | Artigo            | Esse até que foi ok, mas ele teve dificuldade com o código                                              | Parágrafo         |
-| Sieve                       | Livro             | LaTEX                                                                                                   | Parágrafo         |
-| Software-Defined Networking | Artigo            | Arquivo grande comparado com os outros, e imagens grandes, que o RapidOCR teve dificuldade em converter | Parágrafo         |
-| VNS                         | Artigo            | Figuras e Tabelas                                                                                       | Parágrafo         |    
+| Artigo_RUP                  | Artigo            | Parágrafos curtos, muita teoria                                                                         | Parágrafos                   |
+| aula-knn                    | Slides de Aula    | Paragrafos curtos                                                                                       | Seção delimitada por Heading |
+| bfs-notes                   | Livro             | Muito código inline e figuras                                                                           | Janela deslizante            |
+| floyd_warshall              | Livro             | Paragrafos curtos e muito LaTEX                                                                         | Janela deslizante            |
+| IoT                         | Livro             | Ideias extensas para a classificação dos chunks                                                         | Janela deslizante            |
+| modular                     | Livro             | Notação matemática densa                                                                                | Janela deslizante            |
+| progparalela                | Artigo            | Esse até que foi ok, mas ele teve dificuldade com o código                                              | Parágrafo                    |
+| Sieve                       | Livro             | LaTEX                                                                                                   | Janela deslizante            |
+| Software-Defined Networking | Artigo            | Arquivo grande comparado com os outros, e imagens grandes, que o RapidOCR teve dificuldade em converter | Parágrafo                    |
+| VNS                         | Artigo            | Figuras e Tabelas                                                                                       | Parágrafo                    |    
